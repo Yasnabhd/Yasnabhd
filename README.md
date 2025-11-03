@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-<img width="1024" height="1024" alt="Gemini_Generated_Image_e30f89e30f89e30f" src="https://github.com/user-attachments/assets/9c844c17-a84a-478f-b6ab-cbceff3cef15" />
 
 
 ## 🧠 Skills & Technologies
